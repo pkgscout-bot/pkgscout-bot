@@ -7,6 +7,6 @@ Automated account that sends WinGet package updates to
 | Pull requests | Count |
 |---|---|
 | [Merged](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3Apkgscout-bot+is%3Amerged) | 211 |
-| [Open](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3Apkgscout-bot+is%3Aopen) | 15 |
+| [Open](https://github.com/microsoft/winget-pkgs/pulls?q=is%3Apr+author%3Apkgscout-bot+is%3Aopen) | 14 |
 
 Owner: @TejasMate. [Report a problem](https://github.com/UnarchiveTech/PkgScout/issues).
